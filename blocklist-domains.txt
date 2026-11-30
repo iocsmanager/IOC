@@ -186,3 +186,6 @@ klive.live.com
 *://axthsn.com/*
 *://rvtumd.com/*
 *://download1336.mediafire.com/*
+supportxmr.com
+*.supportxmr.com
+pool.supportxmr.com
