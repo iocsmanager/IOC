@@ -189,3 +189,4 @@ klive.live.com
 supportxmr.com
 *.supportxmr.com
 pool.supportxmr.com
+*://scinvite.cc/*
