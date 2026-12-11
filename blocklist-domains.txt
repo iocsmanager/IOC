@@ -193,4 +193,4 @@ pool.supportxmr.com
 *://links.notification.intuit.com/*
 *://urbancoastalstays.com/*
 urbancoastalstays.com/*
-pool.supportxmr.com
+pool.supportxmr.com/*
