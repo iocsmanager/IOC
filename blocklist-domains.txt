@@ -191,3 +191,5 @@ supportxmr.com
 pool.supportxmr.com
 *://scinvite.cc/*
 *://links.notification.intuit.com/*
+*://urbancoastalstays.com/*
+urbancoastalstays.com/*
