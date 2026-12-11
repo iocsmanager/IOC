@@ -187,3 +187,6 @@ ftp://dataShare:2bTWYKNn7aK7Rqp9mnv3@176.113.115.209
 supportxmr.com
 *.supportxmr.com
 pool.supportxmr.com
+http://180.71.194.241:5999/s
+http://38.242.137.130:7000/get/J4I2BWp1pD/netsrv.exe
+http://134.255.225.217:8082/get/IQUdpHFmpA/tesst.json
