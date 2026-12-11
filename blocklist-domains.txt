@@ -194,3 +194,4 @@ pool.supportxmr.com
 *://urbancoastalstays.com/*
 urbancoastalstays.com/*
 pool.supportxmr.com/*
+mail.gruasquito.com*
