@@ -195,3 +195,6 @@ pool.supportxmr.com
 urbancoastalstays.com/*
 pool.supportxmr.com/*
 mail.gruasquito.com*
+*.ri5sxz8f5zpmjr8ho0.com
+vpn-api.proton.me
+*.opera-mini.net
