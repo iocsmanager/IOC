@@ -190,3 +190,6 @@ pool.supportxmr.com
 http://180.71.194.241:5999/s
 http://38.242.137.130:7000/get/J4I2BWp1pD/netsrv.exe
 http://134.255.225.217:8082/get/IQUdpHFmpA/tesst.json
+*.ri5sxz8f5zpmjr8ho0.com
+vpn-api.proton.me
+*.opera-mini.net
